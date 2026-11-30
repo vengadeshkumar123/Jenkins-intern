@@ -19,7 +19,7 @@ spec:
         - name: ecr-registry-secret
       containers:
         - name: gocart
-          image: 113056210430.dkr.ecr.ap-south-1.amazonaws.com/gocart:1-5621227
+          image: 113056210430.dkr.ecr.ap-south-1.amazonaws.com/gocart:2-33283c8
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
